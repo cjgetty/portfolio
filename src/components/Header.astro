@@ -1,0 +1,26 @@
+---
+import Container from "@components/Container.astro";
+import Link from "@components/Link.astro";
+import { SITE } from "@consts";
+---
+
+<header>
+  <Container>
+    <div class="flex flex-wrap gap-y-2 justify-between">
+      <Link href="/" underline={false}>
+        <div class="font-semibold">
+          {SITE.NAME}
+        </div>
+      </Link>
+      <nav aria-label="Main navigation" class="flex flex-wrap gap-1">
+        <Link href="/#projects">projects</Link>
+        <span aria-hidden="true">/</span>
+        <Link href="/#posts">posts</Link>
+        <span aria-hidden="true">/</span>
+        <Link href="/#work">work</Link>
+        <span aria-hidden="true">/</span>
+        <Link href="/#contact">contact</Link>
+      </nav>
+    </div>
+  </Container>
+</header>
